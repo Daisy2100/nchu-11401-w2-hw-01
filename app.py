@@ -93,7 +93,7 @@ with col1:
     c2.metric(label="模型學習到的截距", value=f"{learned_b:.2f}", delta=f"{learned_b - intercept_b:.2f}")
 
 with col2:
-    st.subheader("擁合優度")
+    st.subheader("擬合優度")
     c1, c2 = st.columns(2)
     c1.metric(label="R-squared (R²)", value=f"{r2:.3f}", help="越接近1，代表模型解釋力越強。")
     c2.metric(label="均方誤差 (MSE)", value=f"{mse:.2f}", help="誤差越小越好。")
